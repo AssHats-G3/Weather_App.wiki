@@ -1,5 +1,5 @@
 # Funktioner
-##BuildFirstView()
+## BuildFirstView()
 Bygger Firstview udfra currentViewTime, dayData, Weekdata og design oplæg fra XD handoff.
 Skal bruge understøttende CSS classes.
 
@@ -18,6 +18,6 @@ Vejret de næste dage komponentet
 
 location-komponentet med søgemulighed.
 
-##SwipeDetection()
+## SwipeDetection()
 Et system af event handlers der kan detektere swipe og retning. 
 Skal undersøges hvordan man gør.
