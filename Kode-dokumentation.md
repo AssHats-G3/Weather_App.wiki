@@ -25,13 +25,13 @@ location-komponentet med søgemulighed.
 Et system af event handlers der kan detektere swipe og retning. 
 Skal undersøges hvordan man gør.
 
-##BuildLoadingScreen()
+## BuildLoadingScreen()
 
 byg et view der fortæller brugeren at vi loader data
 
-##InitApp()
+## InitApp()
 
 Kalder buildLoadingScreen(), opdaterer myApp med dom elementet med id "myApp" og kalder MakeLocationData().
 
-##MakeLocationData
+## MakeLocationData
 opsnapper location og kalder FetchData().
