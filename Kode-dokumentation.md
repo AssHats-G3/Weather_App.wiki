@@ -3,7 +3,7 @@
 ### Kontroller Kode
 ### ON Load
 ## InitApp()
-# MakeLocationData()
+# FetchLocationData()
 Find personens lokation
 Hvis lokation ikke kan findes => error()
 Hvis person siger nej til popup => error()
