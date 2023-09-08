@@ -1,5 +1,37 @@
 # Funktioner
 
+### Kontroller Kode
+### ON Load
+## InitApp()
+# MakeLocationData()
+Find personens lokation
+Hvis lokation ikke kan findes => error()
+Hvis person siger nej til popup => error()
+Default lokation (Kbh)
+
+# Fetch Data
+Fetch fra vejrAPI, og brug den specifikke lokation (Hvis vi kan få personens lokation, bruger vi den. Hvis ikke bruger vi KBH)
+Hent vejr for hver time, og hver dag(7 dage)
+Hent temparatur, generalt og for hver time.
+Hent vind styrke og retning, generalt og for hver time.
+Hvis den ikke kan finde dataen => error()
+
+# DataConversion()
+Hent alt data oppe fra fetch
+Send dataen videre til forskellige funktioner =>
+MakeWeekData()
+TimeTableFunction()
+DailyView()
+SpecificDayView()
+SpecificDayViewTimeTable()
+
+#Error Handling
+Hvis der er en error, lav en error(), som bliver vist.
+
+
+
+
+
 ## BuildFirstView()
 
 Bygger Firstview udfra currentViewTime, dayData, Weekdata og design oplæg fra XD handoff.
